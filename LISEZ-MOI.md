@@ -126,8 +126,8 @@ Cinq sources :
   Champs-Pierreux). Place Édouard Mayer : `142` côté nord, en plus du `67`.
   Au Vieux-Pont : `143` 14 allée Étienne Cabet. Quartier Université, placés
   d'après des captures annotées (à quelques mètres près) : `144` 1 allée Joseph Lakanal, `145`
-  300 allée de Gascogne et `146` 22 allée de Savoie. Quartier République : `147`, relevé par
-  coordonnées (48.905097, 2.209448), adresse à préciser.
+  300 allée de Gascogne et `146` 22 allée de Savoie. Quartier République : `147` allée de
+  l'Archéologie (voie la plus proche), devant la station de tramway.
 
 Le **n° 112** (17 allée Etienne Cabet), marqué introuvable le 4 septembre, a été retrouvé
 le 30 septembre à 11 m de sa position enregistrée : position corrigée et statut repassé à
