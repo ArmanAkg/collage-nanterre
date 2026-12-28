@@ -24,7 +24,7 @@ pas : le navigateur bloque la lecture de `panneaux.json` en `file://`.
 | Fichier | Rôle |
 |---|---|
 | `outil-collage.html` | l'outil (page unique, aucune installation) |
-| `panneaux.json` | les 117 emplacements : n°, adresse, quartier, coordonnées, lien OSM, statut |
+| `panneaux.json` | les 118 emplacements : n°, adresse, quartier, coordonnées, lien OSM, statut |
 | `zones.json` | contours des 6 boucles des groupes Telegram et de la ville, copiés de l'outil Tractage ; tracés en pointillés sur la carte |
 | `carte-panneaux.jpg` | la carte d'origine, calée géographiquement (archive, l'outil ne l'affiche plus) |
 | `690d4825-….jfif` | l'image source d'origine |
@@ -87,7 +87,7 @@ l'historique git (`git show cf30235:outil-collage.html`).
 
 ## D'où viennent les données
 
-**117 emplacements, 131 panneaux physiques**, sur 10 quartiers de Nanterre.
+**118 emplacements, 132 panneaux physiques**, sur 10 quartiers de Nanterre.
 
 Ces chiffres sont ceux qui restent **après la campagne de vérification** de septembre 2026 :
 20 emplacements ont été supprimés, 1 repositionné, et les 103 restants portent tous un
@@ -111,7 +111,7 @@ Cinq sources :
   traité jusqu'ici.
 - **`Framacarte` — 2 emplacements** (n° 124 et 125) : `8 Rue Jacques Decour` et
   `56 Rue Abdelmalek Sayad`. **Non vérifiés**, à contrôler sur place.
-- **`Terrain` — 22 emplacements** relevés directement sur place et
+- **`Terrain` — 23 emplacements** relevés directement sur place et
   confirmés d'office, sauf `137` (67 boulevard Jules Mansart, adresse absente de la Base
   Adresse Nationale : position approchée, près de l'école Miriam Makeba, à vérifier) :
   `133` sous le pont face à l'université (2 panneaux), `134` boulevard du 17 Octobre 1961
@@ -126,7 +126,8 @@ Cinq sources :
   Champs-Pierreux). Place Édouard Mayer : `142` côté nord, en plus du `67`.
   Au Vieux-Pont : `143` 14 allée Étienne Cabet. Quartier Université, placés
   d'après des captures annotées (à quelques mètres près) : `144` 1 allée Joseph Lakanal, `145`
-  300 allée de Gascogne et `146` 22 allée de Savoie.
+  300 allée de Gascogne et `146` 22 allée de Savoie. Quartier République : `147`, relevé par
+  coordonnées (48.905097, 2.209448), adresse à préciser.
 
 Le **n° 112** (17 allée Etienne Cabet), marqué introuvable le 4 septembre, a été retrouvé
 le 30 septembre à 11 m de sa position enregistrée : position corrigée et statut repassé à
